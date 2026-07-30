@@ -156,6 +156,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+mnist/
 
 # Spyder project settings
 .spyderproject
